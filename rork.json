@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "Tape",
+      "path": "android-tape",
+      "framework": "kotlin"
+    }
+  ],
+  "$schema": "https://rork.com/schema/rork.json"
+}
